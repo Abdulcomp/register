@@ -1,0 +1,12 @@
+{
+  "description": "NACO Ads website",
+  "domain": "is-a.dev",
+  "subdomain": "nacoads",
+  "owner": {
+    "repo": "https://github.com/Abdulcomp/nacoads",
+    "email": "abdulsalamh851@gmail.com"
+  },
+  "record": {
+    "CNAME": "abdulcomp.github.io"
+  }
+}
